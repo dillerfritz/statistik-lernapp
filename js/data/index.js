@@ -315,6 +315,21 @@ const FORSCHUNG_TOPICS = [].concat(
   FORSCHUNG_CHAPTER12_TOPICS
 );
 
+const UBST_CHAPTERS = [
+  { id: 1, title: "Grundlagen der Besteuerung",                 accent: "#4c6ef5", group: "Grundlagen der Besteuerung" },
+  { id: 2, title: "Bauelemente und Steuerpflicht",              accent: "#7048e8", group: "Besteuerung von Einkommen" },
+  { id: 3, title: "Erwerbssphäre versus Konsumsphäre",          accent: "#ae3ec9", group: "Besteuerung von Einkommen" },
+  { id: 4, title: "Methoden der Einkommensermittlung",          accent: "#d6336c", group: "Besteuerung von Einkommen" },
+  { id: 5, title: "Steuersätze und Einkommensteuertarif",       accent: "#f76707", group: "Besteuerung von Einkommen" }
+];
+const UBST_TOPICS = [].concat(
+  UBST_CHAPTER1_TOPICS,
+  UBST_CHAPTER2_TOPICS,
+  UBST_CHAPTER3_TOPICS,
+  UBST_CHAPTER4_TOPICS,
+  UBST_CHAPTER5_TOPICS
+);
+
 const SUBJECTS = [
   {
     id: "statistik",
@@ -445,5 +460,15 @@ const SUBJECTS = [
     accent: "#5b8def",
     chapters: FORSCHUNG_CHAPTERS,
     topics: FORSCHUNG_TOPICS
+  },
+  {
+    id: "ubst",
+    title: "Unternehmensbesteuerung",
+    studiengang: ["Betriebswirtschaft"],
+    semester: 3,
+    icon: "🧾",
+    accent: "#7048e8",
+    chapters: UBST_CHAPTERS,
+    topics: UBST_TOPICS
   }
 ];
