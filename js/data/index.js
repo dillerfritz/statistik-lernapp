@@ -320,14 +320,24 @@ const UBST_CHAPTERS = [
   { id: 2, title: "Bauelemente und Steuerpflicht",              accent: "#7048e8", group: "Besteuerung von Einkommen" },
   { id: 3, title: "Erwerbssphäre versus Konsumsphäre",          accent: "#ae3ec9", group: "Besteuerung von Einkommen" },
   { id: 4, title: "Methoden der Einkommensermittlung",          accent: "#d6336c", group: "Besteuerung von Einkommen" },
-  { id: 5, title: "Steuersätze und Einkommensteuertarif",       accent: "#f76707", group: "Besteuerung von Einkommen" }
+  { id: 5, title: "Steuersätze und Einkommensteuertarif",       accent: "#f76707", group: "Besteuerung von Einkommen" },
+  { id: 6, title: "Unternehmenseinkommen: Grundlagen",          accent: "#0ca678", group: "Unternehmens- und Kapitaleinkommen" },
+  { id: 7, title: "Unternehmenseinkommen: ESt und KSt",         accent: "#1098ad", group: "Unternehmens- und Kapitaleinkommen" },
+  { id: 8, title: "Unternehmenseinkommen: Gewerbesteuer",       accent: "#1c7ed6", group: "Unternehmens- und Kapitaleinkommen" },
+  { id: 9, title: "Unternehmenseinkommen: Rechtsformvergleich", accent: "#4263eb", group: "Unternehmens- und Kapitaleinkommen" },
+  { id: 10, title: "Kapitaleinkünfte: Zinsen und Dividenden",   accent: "#5f3dc4", group: "Unternehmens- und Kapitaleinkommen" }
 ];
 const UBST_TOPICS = [].concat(
   UBST_CHAPTER1_TOPICS,
   UBST_CHAPTER2_TOPICS,
   UBST_CHAPTER3_TOPICS,
   UBST_CHAPTER4_TOPICS,
-  UBST_CHAPTER5_TOPICS
+  UBST_CHAPTER5_TOPICS,
+  UBST_CHAPTER6_TOPICS,
+  UBST_CHAPTER7_TOPICS,
+  UBST_CHAPTER8_TOPICS,
+  UBST_CHAPTER9_TOPICS,
+  UBST_CHAPTER10_TOPICS
 );
 
 const SUBJECTS = [
