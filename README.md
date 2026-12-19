@@ -4,7 +4,7 @@ Eine Lernapp für mehrere Fächer: Statistik (Deskriptive Statistik, Wahrscheinl
 
 Themen nach Kapitel wählbar → Erklärung → Übungsaufgaben (mit Lösung) → Quiz (mit sofortigem Feedback und Punktestand). Der Lernfortschritt wird lokal im Browser gespeichert (localStorage).
 
-## ⚠️ Fairness-Hinweis zu Claude-Abos
+## ⚠️ Disclaimer: Fairness bei Claude-Abos
 
 Inhalte in dieser App werden mit einem **privaten, kostenpflichtigen Claude-Abo** erstellt. Jede neue Aufgabe verbraucht Tokens – also Geld und Kontingent einer einzelnen Person.
 

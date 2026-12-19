@@ -26,6 +26,8 @@ function getCurrentTopic() {
 }
 
 function setView(viewName) {
+  // Beim Wechsel der Ansicht nach oben scrollen, damit der Disclaimer sichtbar ist.
+  if (state.view !== viewName) window.scrollTo(0, 0);
   state.view = viewName;
   Object.keys(views).forEach(function (key) {
     views[key].hidden = key !== viewName;

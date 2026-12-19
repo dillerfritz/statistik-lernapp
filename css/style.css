@@ -538,22 +538,20 @@ main#app {
   .dashboard-subject-row { flex-wrap: wrap; }
 }
 
-/* Fairness-Hinweis */
+/* Fairness-Disclaimer (oben auf jeder Seite) */
 .fairness-banner {
-  max-width: 960px;
-  margin: 16px auto 0;
-  padding: 14px 18px;
-  border: 2px solid #e8590c;
-  border-left-width: 6px;
-  border-radius: 10px;
+  width: 100%;
+  padding: 10px 16px;
   background: #fff4e6;
   color: #5c2b00;
+  border-bottom: 3px solid #e8590c;
   line-height: 1.45;
+  font-size: 0.92rem;
 }
-.fairness-banner strong { display: block; font-size: 1.05rem; margin-bottom: 4px; }
-.fairness-banner p { margin: 4px 0 0; }
-[data-theme="dark"] .fairness-banner { background: #3a2410; color: #ffd8a8; border-color: #ff922b; }
+.fairness-inner { max-width: 1040px; margin: 0 auto; }
+.fairness-banner strong { display: block; font-size: 1rem; margin-bottom: 2px; }
+.fairness-banner p { margin: 0; }
+[data-theme="dark"] .fairness-banner { background: #3a2410; color: #ffd8a8; border-bottom-color: #ff922b; }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .fairness-banner { background: #3a2410; color: #ffd8a8; border-color: #ff922b; }
+  :root:not([data-theme="light"]) .fairness-banner { background: #3a2410; color: #ffd8a8; border-bottom-color: #ff922b; }
 }
-@media (max-width: 1000px) { .fairness-banner { margin: 12px 16px 0; } }
