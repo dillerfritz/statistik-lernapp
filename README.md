@@ -4,6 +4,14 @@ Eine Lernapp für mehrere Fächer: Statistik (Deskriptive Statistik, Wahrscheinl
 
 Themen nach Kapitel wählbar → Erklärung → Übungsaufgaben (mit Lösung) → Quiz (mit sofortigem Feedback und Punktestand). Der Lernfortschritt wird lokal im Browser gespeichert (localStorage).
 
+## ⚠️ Disclaimer: Fairness bei Claude-Abos
+
+Inhalte in dieser App werden mit einem **privaten, kostenpflichtigen Claude-Abo** erstellt. Jede neue Aufgabe verbraucht Tokens – also Geld und Kontingent einer einzelnen Person.
+
+**Nutze nicht ungefragt das Claude-Abo von jemand anderem und verbrenne nicht dessen Tokens.** Wer neue Inhalte möchte, fragt vorher, beteiligt sich an den Kosten oder nutzt sein eigenes Abo.
+
+_In Liebe, euer bisheriger Claude-Zahler ❤️_
+
 ## Nutzung
 
 Einfach `index.html` im Browser öffnen - keine Installation, kein Build-Schritt, kein Server nötig.
