@@ -555,3 +555,4 @@ main#app {
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .fairness-banner { background: #3a2410; color: #ffd8a8; border-bottom-color: #ff922b; }
 }
+.fairness-banner .fairness-sign { margin-top: 4px; font-style: italic; }

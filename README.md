@@ -10,6 +10,8 @@ Inhalte in dieser App werden mit einem **privaten, kostenpflichtigen Claude-Abo*
 
 **Nutze nicht ungefragt das Claude-Abo von jemand anderem und verbrenne nicht dessen Tokens.** Wer neue Inhalte möchte, fragt vorher, beteiligt sich an den Kosten oder nutzt sein eigenes Abo.
 
+_In Liebe, euer bisheriger Claude-Zahler ❤️_
+
 ## Nutzung
 
 Einfach `index.html` im Browser öffnen - keine Installation, kein Build-Schritt, kein Server nötig.
